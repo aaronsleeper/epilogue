@@ -2,7 +2,7 @@
 
 A living, public, curated corpus — Aaron's story, ideas, and methods, translated for a context-zero reader. The site is the **first consumer of the Corvus writing district** (reading-first surfaces; articles/wiki later). Project plan: `~/.claude/plans/epilogue.md`. District record: [ESTABLISHMENT.md](ESTABLISHMENT.md) · catalog: [WRITING-INDEX.md](WRITING-INDEX.md).
 
-**NOT PUBLIC YET.** No git remote by design — the repo goes public (that publicness IS the preservation intent) only on Aaron's explicit publish go (`d4b8f1`). Add no remote, deploy nowhere, before that go.
+**PUBLIC since 2026-08-12** (Aaron's publish go, plan step `d4b8f1`) — the repo's publicness IS the preservation intent: it should outlive any particular hosting. Remote: `github.com/aaronsleeper/epilogue`. Live at an unindexed URL on builtbycorvus.com (reception layer); the repo is the durable layer. Everything committed here is world-readable — client names, named humans, and vault-sensitive content never land in this repo (raw material stays in the private capture ledger).
 
 ## Commands
 
