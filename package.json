@@ -1,0 +1,12 @@
+{
+  "name": "epilogue",
+  "private": true,
+  "type": "module",
+  "description": "Epilogue — a living, public, curated corpus. Corvus writing district, first consumer. Zero dependencies.",
+  "scripts": {
+    "emit": "node render/emit.mjs",
+    "verify": "node qa/falsify.mjs && node qa/check.mjs",
+    "falsify": "node qa/falsify.mjs",
+    "probe": "node qa/probe-render.mjs"
+  }
+}
